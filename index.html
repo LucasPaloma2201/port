@@ -1,90 +1,196 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>PORTFOLIO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Lucas Gonzalo Paloma — Portfolio</title>
 </head>
 <body>
-    <Header>
+
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <header>
         <div class="logo">
-            <h2> LUCAS GONZALO <SPan> PALOMA</SPan></h2>
-            
+            <span class="logo-first">LUCAS</span>
+            <span class="logo-sep">·</span>
+            <span class="logo-last">PALOMA</span>
         </div>
-        <UL>
-            <LI> <a href="#inicio">Inicio</a></LI>
-            <LI> <a href="#experiencia">Experiencia</a></LI>
-            <LI> <a href="#proyecto">Proyecto</a></LI>
-            <LI> <a href="#contacto">Contacto</a></LI>
-        </UL>
-    </Header>
+        <nav>
+            <ul>
+                <li><a href="#inicio"><span>01</span> Inicio</a></li>
+                <li><a href="#experiencia"><span>02</span> Experiencia</a></li>
+                <li><a href="#proyectos"><span>03</span> Proyecto</a></li>
+                <li><a href="#contacto"><span>04</span> Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
     <main>
+
         <section id="inicio" class="hero">
-            <div class="hero-contenet">
+            <div class="hero-bg-text">PALOMA</div>
+            <div class="hero-content">
+                <div class="hero-image-wrap">
+                    <div class="hero-image-frame">
+                        <img src="IMG-20230302-WA0028 (1).jpeg" alt="Lucas Gonzalo Paloma">
+                    </div>
+                    <div class="hero-image-deco"></div>
+                </div>
                 <div class="hero-text">
-                    <h1>LUCAS PALOMA</h1>
-                    <h2>Estudiante en la Facultad UTN REGIONAL TUCUMAN</h2>
-                    <p>Tecnico Universitario en Programacion</p>
-                    <img src="" alt="">
-
+                    <p class="hero-subtitle">Bienvenido a mi portfolio</p>
+                    <h1 class="hero-name">Lucas<br><em>Gonzalo</em><br>Paloma</h1>
+                    <div class="hero-divider"></div>
+                    <p class="hero-role">Técnico Universitario en Programación</p>
+                    <p class="hero-institution">UTN — Regional Tucumán</p>
+                    <div class="hero-cta">
+                        <a href="#experiencia" class="btn-primary">Ver Experiencia</a>
+                        <a href="#proyectos" class="btn-ghost">Ver Proyecto</a>
+                    </div>
                 </div>
-                <div class="social-links">
-                    <a href="https://instragram.com/Paloma_de cuero", target="_blank"> </a> <i class="fa-brands fa-instragram"></i>
-
-                </div>
-
             </div>
+            <div class="hero-scroll">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+         </section>
 
-        </section>
-
-        <section id="experiencia" class="EXPERIENCIA"> 
-            <h2>EXPERIENCIA LABORAL </h2>
+<section id="experiencia" class="experiencia">
+            <div class="section-header">
+                <span class="section-tag">Trayectoria</span>
+                <h2 class="section-title">Experiencia<br><em>Laboral</em></h2>
+            </div>
             <div class="timeline">
                 <div class="timeline-item">
-                    <span class="date">2009-2026</span>
-                    <h3>policia de la provincia de Santiago del Estero</h3>
-                    <p>Oficial Principal</p>
-
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2009 — 2026</span>
+                        <h3>Oficial Principal</h3>
+                        <p class="timeline-org">Policía de la Provincia de Santiago del Estero</p>
+                        <p class="timeline-desc">Diecisiete años de servicio en la fuerza policial, desarrollando liderazgo, disciplina y compromiso con la seguridad pública.</p>
+                    </div>
                 </div>
-                            <div class="timeline">
-                <div class="timeline-item">
-                    <span class="date">2025-2026</span>
-                    <h3>Estudiante en Tecnico Universitario en Programacion</h3>
-                    <p>Universidad Tecnologica-Tucuman</p>
-
+                 <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-dot active"></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-card active">
+                        <span class="timeline-date">2025 — Presente</span>
+                        <h3>Estudiante Universitario</h3>
+                        <p class="timeline-org">Universidad Tecnológica Nacional — Tucumán</p>
+                        <p class="timeline-desc">Cursando la carrera de Técnico Universitario en Programación, ampliando horizontes hacia el mundo del desarrollo de software.</p>
+                    </div>
                 </div>
-
-            </div>
-
-        </section>
+                  <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">Expectativa Futura</span>
+                        <h3>Crecimiento Profesional</h3>
+                        <p class="timeline-org">Formación Continua</p>
+                        <p class="timeline-desc">Continuar creciendo en mi formación profesional para mantenerme a la altura de las demandas del mercado laboral actual y futuro.</p>
+                    </div>
+                </div>
+                 <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-dot active"></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-card active">
+                        <span class="timeline-date">Mi Filosofía</span>
+                        <h3>La Edad es Solo un Número</h3>
+                        <p class="timeline-org">Actitud & Valores</p>
+                        <p class="timeline-desc">Soy una persona proactiva y mi trayectoria habla por sí misma. No encuentro techo para aprender. A pesar de tener el doble de edad que algunos compañeros, solo quiero crecer y demostrar que lo que realmente vale es superarse cada día.</p>
+                    </div>
+                </div>
+             </div>
+         </section>
+    
         <section id="proyectos" class="proyectos">
-            <div class="proyecto- card">
+            <div class="section-header">
+                <span class="section-tag">Emprendimiento</span>
+                <h2 class="section-title">Proyecto<br><em>Familiar</em></h2>
+            </div>
+            <div class="proyecto-card">
                 <div class="proyecto-img">
-                    <img src="" alt="">
-                
+                    <img src="WhatsApp Image 2026-04-16 at 8.44.23 AM.jpeg" alt="Paloma de Cueros">
+                    <div class="proyecto-img-overlay"></div>
                 </div>
-                <div class="proyecto- info">
-                    <h3>Paloma_de cuero</h3>
-                    <p>emprendimiento familiar en la creacion de marroquineria de cuero artersanal</p>
-                    <p>El  proyecto inicio desde la idea de mi esposa con el proposito de convinar un jobbi con la intencion de desconectar con la rutina laboral y termino siendo un proyecto con expectatica de crecimiento y volcar en el mercado las creaciones</p>
-
-
+                <div class="proyecto-info">
+                    <span class="proyecto-tag">Marroquinería Artesanal</span>
+                    <h3>Paloma <em>de Cueros</em></h3>
+                    <p class="proyecto-lead">Emprendimiento familiar dedicado a la creación de marroquinería de cuero artesanal de alta calidad.</p>
+                    <p class="proyecto-desc">El proyecto nació desde la pasión de su esposa como un hobby para desconectarse de la rutina laboral, y se convirtió en un emprendimiento con verdaderas expectativas de crecimiento, volcando al mercado creaciones únicas y exclusivas.</p>
+                    <div class="proyecto-items">
+                        <span>Carteras</span>
+                        <span>Cintos</span>
+                        <span>Pecheras</span>
+                        <span>Accesorios</span>
+                    </div>
+                    <a href="https://www.instagram.com/paloma_decueros?igsh=ejd3ZDd2NnpzM2Fm" target="_blank" class="btn-instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                        Ver en Instagram
+                    </a>
                 </div>
-
             </div>
+         </section>
 
-        </section>
-        <footer>
-            <div class="footer">
-                <p>&copy; Derechos Reservados 2026</p>
-
+        <section id="contacto" class="contacto">
+            <div class="section-header">
+                <span class="section-tag">Contacto</span>
+                <h2 class="section-title">Conectemos<br><em>juntos</em></h2>
             </div>
-        </footer>
-        
-
+            <div class="contacto-content">
+                <p>¿Querés saber más sobre mi trabajo o el emprendimiento? No dudes en escribirme.</p>
+                <a href="mailto:lucas@email.com" class="btn-primary">Enviar mensaje</a>
+             </div>
+         </section>
 
     </main>
-    
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-logo">LUCAS PALOMA</div>
+            <p>&copy; 2026 — Derechos Reservados</p>
+            <div class="footer-links">
+                <a href="https://www.instagram.com/paloma_decueros?igsh=ejd3ZDd2NnpzM2Fm" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const cursor = document.querySelector('.cursor');
+        const follower = document.querySelector('.cursor-follower');
+        document.addEventListener('mousemove', e => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+            setTimeout(() => {
+                follower.style.left = e.clientX + 'px';
+                follower.style.top = e.clientY + 'px';
+            }, 80);
+        });
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (e.isIntersecting) e.target.classList.add('visible');
+            });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.timeline-item, .proyecto-card, .section-header').forEach(el => observer.observe(el));
+
+        window.addEventListener('scroll', () => {
+            document.querySelector('header').classList.toggle('scrolled', window.scrollY > 50);
+        });
+    </script>
 </body>
 </html>
