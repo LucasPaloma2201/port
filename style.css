@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --primary-color: #080808;
+    --secundary-color: gray;
+    --backround-color: red;
+    
+
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--backround-color);
+    color: white;
+
+}
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: blue;
+
+}
+
+.logo{
+display: flex;
+align-items: center;
+}
+.logo h2{
+    font-size: 40px;
+    color:antiquewhite;
+}
+.logo span{
+    color: var(--secundary-color)
+
+
+}
+.logo ul{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+.hero img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    
+}
+.hero-content{
+    margin: 30px;
+}
+.hero-text{
+    font-size: 24px;
+    color:#fff;
+    gap: 20px;
+}
+.social-links{
+    margin-top: 20px;
+    font-size: 20px;
+}
+.experencia h2{
+    display: flex;
+    justify-content: center;
+    
+
+}
+.experencia img{
+    display: flex;
+    justify-content: center !important;
+    width: 200px;
+    height: 200px;
+}
+.timeline{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 50px 0;
+}
+.proyectos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.proyectos-card{
+    display: flex;
+    justify-content: center;
+    background-color: blanchedalmond;
+}
+.proyectos-img{
+    width: 200px;
+    height: 200px;
+    margin: 20px;
+    border-radius: 40%;
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: #080808;
+    color: #fff;
+}
+
+
+    
